@@ -81,6 +81,8 @@ Redevelop the cleared 1.13-acre Carbon Mesa lot into a four-unit COBOD BOD2 comm
 
 Detached ADUs generally require a Coastal Development Permit. AB 462 places ADU CDPs on a concurrent 60-day clock with no public hearing and no Coastal Commission appeal. BOD2 fire-rated wall assemblies support compliance in the VHFHSZ. BOD2-specific items: 28-ft height confirmation for the printed floors 1–3 (floor 4 is stick-built), fire-rated wall assemblies, and gantry rail anchoring on slab. Pre-application with Malibu Planning is recommended.
 
+**2027 watch item:** AB 956 and SB 1117 take effect this year and may alter how detached ADUs are valued, permitted, and rented in the coastal zone. Monitor implementation before finalizing the ADU program.
+
 ---
 
 ## 5. Market & Underwriting
@@ -175,7 +177,7 @@ Complete the main residence for owner use or sale. Lease the three ADUs at the $
 
 All-in cost basis (~$5.5–6.5M including estimated lot) implies **3–4x return on cost** before financing.
 
-> Informal analysis for capital advisory — not a formal appraisal. Formal appraisal recommended at entitlement.
+> Informal analysis for capital advisory — not a formal appraisal. Formal appraisal recommended at entitlement. 2027 ADU law changes (AB 956, SB 1117) may affect detached ADU valuation and permitting in the coastal zone — monitor before finalizing.
 
 ---
 
