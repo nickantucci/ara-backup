@@ -83,6 +83,7 @@ Carbon Mesa sits one tier below Carbon Beach — canyon/ocean exposure rather th
 - Formal appraisal recommended at entitlement.
 - ADU rent underwriting ($6K/mo) assumes premium tenant demand; actual lease-up may vary.
 - BOD2 28-ft height for printed floors 1–3 requires Malibu Planning confirmation against detached ADU height norms.
+- **2027 ADU law changes — AB 956 and SB 1117 take effect this year and may alter how detached ADUs are valued, permitted, and rented in the coastal zone; investors should monitor implementation.**
 
 ---
 
